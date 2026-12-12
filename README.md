@@ -77,10 +77,6 @@ Settings are saved in `ladvr_config.txt` (change them in the VR panel; delete th
 | Who | What |
 |---|---|
 | **mark-mon** | The VR framework: XrBridge OpenXR host, vrkit VR panel, proxy loader |
-| **GOTGVR** | The base mod: compositor, frame pacing, VR panel, diagnostics, setup check |
-| **GOTGVR** | Stereo Rebuild (AER-infill), Invisible Infill and Full-rate UI: the method, its passes and its rules |
-| **DD2VR** | The centre-view reconstruction infill |
-| **Tensai37 / JudgmentVR** | Same-engine camera layout, frustum + crop, first person approach |
 | **etra0 / yakuza-freecam, LADFreecam** | Camera and game speed control research |
 | **YakuzaLikeADragon-HeadTracking** | The look-at camera layout |
 | **NVIDIA** | NVAPI (MIT): variable rate shading definitions |
